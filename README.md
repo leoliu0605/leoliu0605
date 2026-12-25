@@ -1,37 +1,25 @@
-# Hi 👋, I'm Leo
+# Hi, I'm Leo
 
-A passionate embedded engineer from 🇹🇼[Taiwan](https://maps.app.goo.gl/A47gkyWReZX5q1rL8).
+Embedded and firmware tech lead based in Taiwan. I write about embedded systems, Embedded Rust, Homelab setups, and local LLMs at [miscellaneous.im](https://miscellaneous.im/), and build developer tools under [PlusLab AI](https://github.com/PlusLab-AI).
 
-<!-- ⚡️**Currently focused on contributing to [zed](https://github.com/zed-industries/zed) and migrating my development process from [VS Code](https://code.visualstudio.com/) to [Zed](https://zed.dev/).** -->
+## Projects
 
-<!-- ![leoliu0605](https://github-readme-stats.vercel.app/api?username=leoliu0605&show_icons=true&locale=en&theme=gruvbox&card_width=440)
+- [PlusLab-AI/embedded-llm-bench](https://github.com/PlusLab-AI/embedded-llm-bench): Embedded C++17 and anti-hallucination benchmark for local LLMs on Apple Silicon.
+- [miscellaneous.im/tools](https://miscellaneous.im/tools/): Browser-based tools for firmware and AI engineers (Local LLM Memory Calculator, MCU Battery Life Calculator, Register Bitfield Decoder).
+- [vscode-image2webp](https://github.com/leoliu0605/vscode-image2webp): VS Code extension to convert JPG and PNG files to WebP from the context menu.
+- [npm-git-setup](https://github.com/leoliu0605/npm-git-setup): Quick Git configuration CLI (`npx @leoli0605/git-setup`).
 
-![leoliu0605](https://github-readme-streak-stats.herokuapp.com/?user=leoliu0605&&theme=gruvbox&card_width=440)
+## Docker images
 
-![leoliu0605](https://github-readme-stats.vercel.app/api/top-langs?username=leoliu0605&show_icons=true&locale=en&layout=compact&theme=gruvbox&card_width=440)
+| Image | Latest version | Build |
+| --- | --- | :---: |
+| [docker-hugo](https://github.com/leoliu0605/docker-hugo) | [![Docker Image Version (latest semver)](https://img.shields.io/docker/v/jafee201153/hugo?sort=semver)](https://hub.docker.com/r/jafee201153/hugo) | ![hugo](https://github.com/leoliu0605/docker-hugo/actions/workflows/publish.yml/badge.svg) |
+| [docker-arm-none-eabi-gcc](https://github.com/leoliu0605/docker-arm-none-eabi-gcc) | [![Docker Image Version (latest semver)](https://img.shields.io/docker/v/jafee201153/arm-none-eabi-gcc?sort=semver)](https://hub.docker.com/r/jafee201153/arm-none-eabi-gcc) | ![jafee201153/arm-none-eabi-gcc](https://github.com/leoliu0605/docker-arm-none-eabi-gcc/actions/workflows/publish.yml/badge.svg) |
 
-[![leoliu0605](https://github-profile-trophy.vercel.app/?username=leoliu0605&row=2&column=4&theme=gruvbox)](https://github.com/ryo-ma/github-profile-trophy) -->
-
-## 🚩 Gist
+## Recent gists
 
 <!-- GISTS_START -->
 
 - [github_alerts.md](https://gist.github.com/leoliu0605/3dfad8f972656044b428ee657b8f155e)
 
 <!-- GISTS_END -->
-
-## 🚩 The project I developed
-
-| Project                                                                               | -                                                                                                                                                                               |                                                                  -                                                                  |
-| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------: |
-| [docker-hugo](https://github.com/leoliu0605/docker-hugo)                               | [![Docker Image Version (latest semver)](https://img.shields.io/docker/v/jafee201153/hugo?sort=semver)](https://hub.docker.com/r/jafee201153/hugo)                              | ![hugo](https://github.com/leoliu0605/docker-hugo/actions/workflows/publish.yml/badge.svg)                                           |
-| [docker-arm-none-eabi-gcc](https://github.com/leoliu0605/docker-arm-none-eabi-gcc)     | [![Docker Image Version (latest semver)](https://img.shields.io/docker/v/jafee201153/arm-none-eabi-gcc?sort=semver)](https://hub.docker.com/r/jafee201153/arm-none-eabi-gcc)    | ![jafee201153/arm-none-eabi-gcc](https://github.com/leoliu0605/docker-arm-none-eabi-gcc/actions/workflows/publish.yml/badge.svg)     |
-
-## 🗺️ Embedded Engineer Roadmap
-
-<a target="_blank" href="https://github.com/m3y54m/Embedded-Engineering-Roadmap" style="display: inline-block;"><img src="./assets/Embedded-Engineering-Roadmap.drawio.png" alt="Embedded Engineer Roadmap" width="440" /></a>
-
-## 🔗 Related Links
-
-- [Embedded-Engineering-Roadmap](https://github.com/m3y54m/Embedded-Engineering-Roadmap)
-- [Full-Stack-Roadmap](https://roadmap.sh/full-stack)
